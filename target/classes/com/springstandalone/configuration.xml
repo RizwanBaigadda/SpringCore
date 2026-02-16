@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xmlns:util="http://www.springframework.org/schema/util"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd
+                           http://www.springframework.org/schema/util
+                           http://www.springframework.org/schema/util/spring-util.xsd">
+                           
+
+<!-- here standalone is ntg but a way to not repeat things (list) by declaring the list values outsdie the beans
+and specify which list being used and give id (which be used where ever we want this list this id used )
+ -->
+
+
+<util:list list-class="java.util.ArrayList" id="id1">
+
+
+<value>devloper</value>
+<value>devops</value>
+<value>engineer</value>
+<value>manager</value>
+
+</util:list>
+
+<util:list list-class="java.util.ArrayList" id="id2">
+
+
+<value>2</value>
+<value>3</value>
+<value>4</value>
+<value>10</value>
+
+</util:list>
+
+<bean class = "com.springstandalone.person" name = "person1">
+<property name="friends" ref = "id1"></property>
+<property name = "idnumbers" ref = "id2"></property>
+
+</bean>
+
+
+
+
+
+
+
+
+
+</beans>

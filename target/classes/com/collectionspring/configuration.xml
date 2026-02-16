@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd">
+	<!-- Your bean definitions and configuration go here -->
+
+	<!-- here we define beans (java classes) and their variables with values 
+		whenever we call that bean the ioc create obj and given to classpathxmlfile 
+		where we create in the main java class -->
+
+
+	<bean class="com.collectionspring.Employee" name="rizwan">
+
+		<property name="id" value="10"></property>
+		<property name="name" value="rizwan"></property>
+		<property name="project">
+			<list>
+				<value>note making</value>
+				<value>employee management</value>
+				<value>Bank management</value>
+			</list>
+		</property>
+
+		<property name="phone">
+			<set>
+				<value>3456757878</value>
+				<value>34656878</value>
+				<value>4477878</value>
+			</set>
+		</property>
+
+		<property name="languages">
+			<map>
+				<entry key="python" value="2months"></entry>
+				<entry key="java" value="3months"></entry>
+				<entry key="sql" value="1.5months"></entry>
+			</map>
+		</property>
+
+
+
+
+	</bean>
+
+
+
+
+
+
+
+</beans>

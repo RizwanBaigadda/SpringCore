@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+                       http://www.springframework.org/schema/beans/spring-beans.xsd
+                       http://www.springframework.org/schema/context
+                       http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Define the beans and their properties -->
+    
+    
+<!--    annnotation ntg but it is given are use over the variable (property ) or setter method or constructor method -->
+<context:annotation-config></context:annotation-config>
+
+<bean class="com.autowire.annotation.harddisk" name="disk4">
+        <property name="storage" value="2tb"></property>
+        <property name="capacity" value="slow"></property>
+    </bean>
+    
+    <bean class="com.autowire.annotation.harddisk" name="disk1">
+        <property name="storage" value="1tb"></property>
+        <property name="capacity" value="fast"></property>
+    </bean>
+
+
+    <bean class="com.autowire.annotation.laptop" name="laptop" ></bean>
+
+</beans>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd">
+                           
+	<!-- Your bean definitions and configuration go here -->
+
+	<!-- here we define beans (java classes) and their variables with values 
+		whenever we call that bean, the ioc create obj and given to classpathxmlfile 
+		where we create in the main java class -->
+
+
+	<bean class="com.springcore.Student" name="mukesh">
+	
+	<!-- The vlues also be input as attriute not only tags like <property name="id" value ="22"> -->
+	<!-- and if we want another object same we create as below -->
+		<property name="id">
+			<value>22</value>
+		</property>
+
+
+		<property name="name">
+			<value>mukesh</value>	
+		</property>
+
+		<property name="address">
+			<value>tailorcolony</value>
+		</property>
+
+	</bean>
+
+
+
+
+
+
+
+</beans>
